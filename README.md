@@ -36,8 +36,8 @@
 ![Заставка главы 1: Город, очарованный прогрессом](docs/screenshots/01_chapter1_title_ru.png)
 ![Вступительный пересказ сюжета с книжным шрифтом](docs/screenshots/02_story_recap_ru.png)
 ![Исследование аэропорта «Рог Бизона» и панель цели](docs/screenshots/03_airport_explore_ru.png)
-![Карточка загадки № 001 с наградой в пикаратах](docs/screenshots/04_puzzle_card_ru.png)
-![Загадка № 001: условие и кнопки управления](docs/screenshots/05_puzzle_active_ru.png)
+![Карточка загадки № 001 «Вылитый Люк» с наградой в пикаратах](docs/screenshots/04_puzzle_card_ru.png)
+![Загадка № 001 «Вылитый Люк»: условие и кнопки управления](docs/screenshots/05_puzzle_active_ru.png)
 ![Саквояж Лейтона: раздел задач](docs/screenshots/06_trunk_todo_ru.png)
 
 ## Обратная связь
