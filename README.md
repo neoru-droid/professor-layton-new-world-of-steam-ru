@@ -55,4 +55,4 @@
 
 ## Обратная связь
 
-Перевод сделан нейросетью и проверен в игре. Если нашли опечатку, неточный термин или обрезание строки, откройте [Issue](https://github.com/neoru-droid/professor-layton-new-world-of-steam-ru/issues/new?template=translation_fix.md) со скриншотом, поправлю.
+Перевод сделан нейросетью и проверен в игре. Если нашли опечатку, неточный термин или обрезание строки, скиньте скриншот в комментариях под [открытым постом перевода на Boosty](https://boosty.to/cd_tixo/posts/a010ca13-8a7a-4240-b191-d6356fc27709?utm_source=github&utm_medium=readme_feedback&utm_campaign=professor-layton-new-world-of-steam) (без регистрации на GitHub) или откройте [Issue на GitHub](https://github.com/neoru-droid/professor-layton-new-world-of-steam-ru/issues/new?template=translation_fix.md), поправлю.
